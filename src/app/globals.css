@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --pub-green: #1a472a;
+  --pub-green-dark: #0f2818;
+  --pub-gold: #c9a227;
+  --pub-gold-light: #e8c547;
+  --pub-cream: #f5f0e1;
+  --pub-brown: #3d2914;
+  --pub-brown-light: #5c4033;
+  --pub-red: #8b0000;
+  --background: var(--pub-cream);
+  --foreground: var(--pub-brown);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-pub-green: var(--pub-green);
+  --color-pub-green-dark: var(--pub-green-dark);
+  --color-pub-gold: var(--pub-gold);
+  --color-pub-gold-light: var(--pub-gold-light);
+  --color-pub-cream: var(--pub-cream);
+  --color-pub-brown: var(--pub-brown);
+  --color-pub-brown-light: var(--pub-brown-light);
+  --color-pub-red: var(--pub-red);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--pub-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--pub-green);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pub-green-dark);
+}
